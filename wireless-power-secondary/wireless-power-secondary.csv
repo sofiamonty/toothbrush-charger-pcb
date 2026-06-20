@@ -1,0 +1,7 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Footprint","Datasheet","ComponentValue"
+"C1","1","MKS4C033302C00KSSD","","","","SamacSys_Parts:MKS4C033302C00KSSD","https://www.wima.de/wp-content/uploads/media/e_WIMA_MKS_4.pdf","0.18u"
+"C2,C4","2","1u","","","","Capacitor_THT:CP_Axial_L10.0mm_D4.5mm_P15.00mm_Horizontal","~",""
+"C3","1","10u","","","","Capacitor_THT:CP_Radial_D12.5mm_P5.00mm","~",""
+"D1,D2,D3,D4","4","1N4148","","","","Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal","https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf",""
+"IC1","1","LM7805CT","","","","SamacSys_Parts:TO254P470X1028X1955-3P","http://www.ti.com/lit/ds/symlink/lm340.pdf",""
+"J1,J2","2","282834-2","","","","SamacSys_Parts:282834-2_1","https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773458-1_EURO_STYLE_QRG&DocType=Data%20Sheet&DocLang=English&PartCntxt=282834-2&DocFormat=pdf",""
